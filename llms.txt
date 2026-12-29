@@ -1,0 +1,9 @@
+# Saber PKG ROM Launcher
+
+PKG and ROM catalog frontend tile for PS5.
+
+Status: Built and verified locally 2026-12-29; not installed yet. Catalog only: a tile cannot launch games by itself.
+
+Author: Richard (Saber). Contributor: Saber (Muse).
+No game files included. Source is in src/. README.md is the main doc.
+Discord: https://discord.gg/kxjXMva2NG
